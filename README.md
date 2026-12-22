@@ -1,5 +1,5 @@
-## Hi there 👋
-
+## 
+Telegram Mini App developer with 4 years of experience. Founder of Beta, the largest Telegram development studio. Creator of major Telegram projects and an influencer in the TON ecosystem.
 <!--
 **TheStalin1/TheStalin1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
